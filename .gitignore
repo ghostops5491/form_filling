@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.Python
+venv/
+.venv/
+.env/
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Robot Framework outputs
+log.html
+report.html
+output.xml
+*.log
+
+# Test results and artifacts
+results/
+browser/screenshot/
+
+# Environment and secrets (uncomment if env/ has secrets)
+# env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Shell history
+.zsh_history
+.bash_history
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/

@@ -1,0 +1,21 @@
+title: Mr.
+first_name: Yash
+middle_initial: Kumar
+last_name: Chaurasia
+full_name: Yash Kumar Chaurasia
+company: Example Corp
+position: Software Engineer
+address1: 123 MG Road, Bangalore
+address2: 2nd Floor
+city: Bangalore
+state: Karnataka
+country: India
+zip: 560001
+phone: 9876543210
+work_phone: 080-12345678
+fax: 080-87654321
+cell_phone: 080-11223344
+email: yash@example.com
+website: www.example.com
+user_id: yashc
+password: MySecretPass123
